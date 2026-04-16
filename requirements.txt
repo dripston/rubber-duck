@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+python-dotenv
+anthropic
+PyGithub
+qdrant-client
+langchain
+langgraph
+langchain-groq
+py-tree-sitter
+tree-sitter
+tree-sitter-python
+tree-sitter-javascript
+tree-sitter-typescript
+sentence-transformers
+duckduckgo-search
